@@ -1,0 +1,6 @@
+{
+  "name": "ShaadiMarket",
+  "description": "Premium Wedding Services Marketplace for Gaya and Nawada, Bihar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
